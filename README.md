@@ -1,2 +1,26 @@
 # sec-labs-notes
-Estudos práticos em Cibersegurança e Engenharia de Segurança (TryHackMe, redes, Linux e Python).
+
+Repositório público de estudos práticos em **Cibersegurança** e **Engenharia de Segurança**, focado em documentar laboratórios do TryHackMe, fundamentos de redes, Linux, análise de tráfego e automação com Python.
+
+## Objetivo
+Transformar cada laboratório em documentação técnica clara: o que foi testado, quais comandos foram usados, o que foi encontrado e **como mitigar/proteger** o ambiente.
+
+## Estrutura de Pastas
+- `01-redes/` — Fundamentos de TCP/IP, DNS, HTTP, portas e roteamento.
+- `02-linux/` — CLI, permissões, processos, logs (`/var/log`) e comparativos com Windows.
+- `03-recon-e-trafego/` — Reconhecimento passivo/ativo, Nmap, Wireshark e Burp Suite.
+- `04-projetos/` — Scripts em Python, checklists de hardening e mini-relatórios.
+
+## Progresso (4 Semanas)
+- [ ] **Semana 1:** Fundamentos de Redes e Web (`Pre Security`)
+- [ ] **Semana 2:** Linux na Prática e CLI
+- [ ] **Semana 3:** Reconhecimento e Análise de Tráfego
+- [ ] **Semana 4:** Criptografia, Defesa e Projeto em Python
+
+## Índice de Write-ups
+| Data | Plataforma / Sala | Tema | Link |
+| :--- | :--- | :--- | :--- |
+| 2026-12-21 | TryHackMe — Intro to Cyber Security | Ofensiva vs. Defensiva e `dirb` | [Ver nota](./01-redes/2026-12-21-intro-cyber-e-dirb.md) |
+
+## Aviso
+Todo o conteúdo deste repositório foi produzido exclusivamente em ambientes de laboratório autorizados (TryHackMe / VMs locais) para fins educacionais.
