@@ -22,6 +22,7 @@ Transformar cada laboratório em documentação técnica clara: o que foi testad
 | :--- | :--- | :--- | :--- |
 | 2026-12-21 | TryHackMe — Intro to Cyber Security | Ofensiva vs. Defensiva e `dirb` | [Ver nota](./01-redes/2026-12-21-intro-cyber-e-dirb.md) |
 | 2026-12-22 | TryHackMe — Cold Boot | Hardware, POST e recuperação forense (`CB-0047`) | [Ver nota](./01-redes/2026-12-22-cold-boot-cb0047.md) |
+| 2026-12-22 | TryHackMe — Data Trail | Tipos de hardware, forense e isolamento de IoT (`BR-2047`) | [Ver nota](pre-security/data-trail.md) |
 
 ## Aviso
 Todo o conteúdo deste repositório foi produzido exclusivamente em ambientes de laboratório autorizados (TryHackMe / VMs locais) para fins educacionais.
