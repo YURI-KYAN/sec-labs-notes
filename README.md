@@ -5,6 +5,8 @@ Repositório público de estudos práticos em **Cibersegurança** e **Engenharia
 ## Objetivo
 Transformar cada laboratório em documentação técnica clara: o que foi testado, quais comandos foram usados, o que foi encontrado e **como mitigar/proteger** o ambiente.
 
+Novo write-up? Use o [MODELO-WRITEUP.md](MODELO-WRITEUP.md).
+
 ## Estrutura de Pastas
 - `01-redes/` — Fundamentos de TCP/IP, DNS, HTTP, portas e roteamento.
 - `02-linux/` — CLI, permissões, processos, logs (`/var/log`) e comparativos com Windows.
