@@ -14,7 +14,7 @@ Novo write-up? Use o [MODELO-WRITEUP.md](MODELO-WRITEUP.md).
 - `04-projetos/` — Scripts em Python, checklists de hardening e mini-relatórios.
 
 ## Progresso (4 Semanas)
-- [ ] **Semana 1:** Fundamentos de Redes e Web (`Pre Security`) — em andamento: write-ups de 2026-12-21 (Intro to Cyber Security) e 2026-12-22 (Cold Boot e Data Trail) publicados; semana ainda não concluída.
+- [ ] **Semana 1:** Fundamentos de Redes e Web (`Pre Security`) — em andamento: write-ups de 2026-12-21 (Intro to Cyber Security), 2026-12-22 (Cold Boot e Data Trail) e 2026-12-23 (Noções básicas de cliente-servidor) publicados; semana ainda não concluída.
 - [ ] **Semana 2:** Linux na Prática e CLI
 - [ ] **Semana 3:** Reconhecimento e Análise de Tráfego
 - [ ] **Semana 4:** Criptografia, Defesa e Projeto em Python
