@@ -28,7 +28,7 @@ Compreender a diferença entre atuação ofensiva (*Red Team*) e defensiva (*Blu
 - **Autenticação e autorização:** nunca confiar em URLs "secretas" ou painéis administrativos ocultos sem controle de acesso adequado.
 - **Menor privilégio e exposição mínima:** remover arquivos, diretórios de teste e páginas desnecessárias do ambiente de produção.
 - **Monitoramento e *rate limiting*:** configurar WAF/logs para detectar varreduras automatizadas (múltiplas requisições `404` em sequência vindas do mesmo IP) e limitar a taxa de requisições.
-- **Cabeçalhos e mensagens genéricas:** evitar expor informações internas de servidor ou listagem automática de diretórios (*directory listing*).
+- **Cabeçalhos e mensagens genéricas:** evitar expor informações internas de servidor ou listagem automática de diretórios (*directory listing*)..
 
 ## Referências
 - TryHackMe — *Intro to Cyber Security*
