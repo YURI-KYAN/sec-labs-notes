@@ -27,6 +27,7 @@ Novo write-up? Use o [MODELO-WRITEUP.md](MODELO-WRITEUP.md).
 | 2026-12-22 | TryHackMe — Data Trail | Tipos de hardware, forense e isolamento de IoT (`BR-2047`) | [Ver nota](pre-security/data-trail.md) |
 | 2026-12-23 | TryHackMe — Noções básicas de cliente-servidor | Modelo cliente-servidor, DNS, portas, protocolos e DevTools (`Network`/`Response`) | [Ver nota](01-redes/2026-12-23-cliente-servidor-dns-http.md) |
 | 2026-12-25 | TryHackMe — Virtualização | Hipervisores (Tipo 1 e 2), VMs, contêineres e gestão de hosts | [Ver nota](02-linux/2026-12-25-virtualizacao-fundamentos.md) |
+| 2026-12-28 | Fundamentos de Computação em Nuvem | TryHackMe — *Cloud Computing* | `05-cloud` | [Ver nota](05-cloud/2026-12-28-computacao-em-nuvem-fundamentos.md) |
 
 ## Aviso
 Todo o conteúdo deste repositório foi produzido exclusivamente em ambientes de laboratório autorizados (TryHackMe / VMs locais) para fins educacionais.
